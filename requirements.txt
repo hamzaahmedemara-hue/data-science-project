@@ -1,0 +1,9 @@
+black
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+pingouin
+torch
+skops
